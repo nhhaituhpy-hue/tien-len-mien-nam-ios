@@ -1,0 +1,624 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D430D5C0B51F49C59B5FE05B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C8B1290BA2C9DAE82AF14A1 /* RootView.swift */; };
+		2152685F2DEC08E627A0603B /* TienLenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C5C2C340309B6AE6436F43 /* TienLenApp.swift */; };
+		1D5DD8DB696837B0C48604CF /* TienLenAI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2460826C9A0B5528722DFD7E /* TienLenAI.swift */; };
+		3D89B0F9260C9553D4853D16 /* TienLenRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BC3FE0EB76758714B50862A /* TienLenRules.swift */; };
+		CA303B49A2C5D2EAE79D6FE4 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D24D3CAD3D03BABBEF4A913 /* Card.swift */; };
+		1707F8C777341E6B505A2556 /* CardCombo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49952B75353093964664D9B6 /* CardCombo.swift */; };
+		E3A1082BEC8F7AE9C7E3254E /* GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFC67FD207485DDCF9E7829D /* GameModels.swift */; };
+		1CD15838265249BB9F8E42BB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3948926545C414F8B83BE056 /* Assets.xcassets */; };
+		9A33ADCDBB4F94953AB0E435 /* bgm_flute_1.wav in Resources */ = {isa = PBXBuildFile; fileRef = 5874AA5D24CBED0E3BBD7203 /* bgm_flute_1.wav */; };
+		DBB47820A95E6725446AEB56 /* bgm_flute_2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 9BFC9B6354401409135CA038 /* bgm_flute_2.wav */; };
+		F03C56CCB852355F739975BD /* bgm_flute_3.wav in Resources */ = {isa = PBXBuildFile; fileRef = D87676C21D4FFF1D7D50B9B4 /* bgm_flute_3.wav */; };
+		717FAC063BD3A88D6004194C /* bgm_flute_4.wav in Resources */ = {isa = PBXBuildFile; fileRef = 539087EE480BC51F732716F1 /* bgm_flute_4.wav */; };
+		37DA9EEBE55AF25279E7E881 /* card_chop.wav in Resources */ = {isa = PBXBuildFile; fileRef = 82D80B1C2658F1627EA9F738 /* card_chop.wav */; };
+		0D5BF94C998BE9F7AF35CDB3 /* card_deal.wav in Resources */ = {isa = PBXBuildFile; fileRef = D5DA74366DC77DC352A66F1C /* card_deal.wav */; };
+		E31C5C9725DC7D5990C3BFE9 /* card_lose.wav in Resources */ = {isa = PBXBuildFile; fileRef = 7D7BCA55E9B6DF5CBFF8AAF3 /* card_lose.wav */; };
+		927F4ED30CBD7A9CDA6D3E4E /* card_pass.wav in Resources */ = {isa = PBXBuildFile; fileRef = 51C0FA9A838F333481058E0A /* card_pass.wav */; };
+		06B01181FA382578803B0932 /* card_play.wav in Resources */ = {isa = PBXBuildFile; fileRef = 8B55AAAF4198EA96217897DF /* card_play.wav */; };
+		C3BBF59410ECD59DC55135C5 /* card_select.wav in Resources */ = {isa = PBXBuildFile; fileRef = A4C0566BC41DB72CD1E0A18F /* card_select.wav */; };
+		1C3EF8420607475302E7C808 /* card_win.wav in Resources */ = {isa = PBXBuildFile; fileRef = 57206AA289BC959C0D1F0BE4 /* card_win.wav */; };
+		847957DD358FD43A7D48BDBB /* ui_tap.wav in Resources */ = {isa = PBXBuildFile; fileRef = 0A72CE57BA9AD5BAC246C28D /* ui_tap.wav */; };
+		1797A6BFF144D11A6AB9D200 /* voice_chat_chong.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 50DCA539CCACD820E2103D97 /* voice_chat_chong.mp3 */; };
+		37D048470D192526D4C1CBB3 /* voice_chat_doi_heo.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 127C551387B5EE1FFFE92F5F /* voice_chat_doi_heo.mp3 */; };
+		34C39166D3E324F2C03172BE /* voice_chat_heo.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = B78A2198B131B9E2F91AC436 /* voice_chat_heo.mp3 */; };
+		7079CCB77B8D27EBA260437F /* voice_nhat.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 28EC484FDA1D1BB1DEFC59F1 /* voice_nhat.mp3 */; };
+		D895308531EF6ED2BB50C103 /* voice_toi_trang.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 40A8F3E20EBD7EC1F3AEA770 /* voice_toi_trang.mp3 */; };
+		58E2C13E5DEC788D8B20E24E /* voice_ung_heo.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = DC3866DEB150616A87AA552D /* voice_ung_heo.mp3 */; };
+		456CACD6736465A512854B7F /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = CC9D79F48006C37D6E19A678 /* PrivacyInfo.xcprivacy */; };
+		1F6B9E06DFE2E260CC9254E0 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA82BE92079C87DAEBBF19C6 /* HapticManager.swift */; };
+		2C6BE896D7259EA6A2FBF65B /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 669FBF8B7C5C9C43EEEBBB73 /* SettingsStore.swift */; };
+		7414DF5D9CC9F7C38A7454C9 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A27CE1B7FE99483148F3DB9D /* SoundManager.swift */; };
+		2BAE89D4C1ED6351DABD7458 /* TienLenViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBC3A95DC03FB3F1F8A590B9 /* TienLenViewModel.swift */; };
+		3A05EC0E44B30C47C919D970 /* FolkDialogOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = B95E6369431C420E68D80D0F /* FolkDialogOverlay.swift */; };
+		34AD5B5C97E0423FAF747681 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D07757EDB4A6D22BB9CE6202 /* GameView.swift */; };
+		A0D5A7010B5C103EA240E13A /* PlayingCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AAB9B5BA48DD489450783D7 /* PlayingCardView.swift */; };
+		7700692AD2E94615B56DAFE5 /* RoundSettlementOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9910BC6A6E50C6F8826A5AE /* RoundSettlementOverlayView.swift */; };
+		80436BB3696AE8F5B370E20B /* MainMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E767B1D976E2E28545972DFC /* MainMenuView.swift */; };
+		347E38F37C9D2C003CC3FEA9 /* RulesGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5159A8BBADFBA6126E414582 /* RulesGuideView.swift */; };
+		A9F10C1CADA6F45566C44889 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92CC38CB090FE01DE7E8D725 /* SettingsView.swift */; };
+		DF173261020D7D11DDBC0E24 /* FolkTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EEF5D90437A1D51450F037A /* FolkTheme.swift */; };
+		E059654CCDA28034016D8A46 /* TienLenEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842F79A158E3654A18809F15 /* TienLenEngineTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A9CE225BB14B07B8F7836E10 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7228033527FEAD2EB845D4B5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9D9F73E8004FBAE173091026;
+			remoteInfo = TienLen;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3C8B1290BA2C9DAE82AF14A1 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RootView.swift"; sourceTree = "<group>"; };
+		B5C5C2C340309B6AE6436F43 /* TienLenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TienLenApp.swift"; sourceTree = "<group>"; };
+		2460826C9A0B5528722DFD7E /* TienLenAI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TienLenAI.swift"; sourceTree = "<group>"; };
+		1BC3FE0EB76758714B50862A /* TienLenRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TienLenRules.swift"; sourceTree = "<group>"; };
+		2D24D3CAD3D03BABBEF4A913 /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Card.swift"; sourceTree = "<group>"; };
+		49952B75353093964664D9B6 /* CardCombo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CardCombo.swift"; sourceTree = "<group>"; };
+		AFC67FD207485DDCF9E7829D /* GameModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GameModels.swift"; sourceTree = "<group>"; };
+		3948926545C414F8B83BE056 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		5874AA5D24CBED0E3BBD7203 /* bgm_flute_1.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bgm_flute_1.wav"; sourceTree = "<group>"; };
+		9BFC9B6354401409135CA038 /* bgm_flute_2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bgm_flute_2.wav"; sourceTree = "<group>"; };
+		D87676C21D4FFF1D7D50B9B4 /* bgm_flute_3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bgm_flute_3.wav"; sourceTree = "<group>"; };
+		539087EE480BC51F732716F1 /* bgm_flute_4.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bgm_flute_4.wav"; sourceTree = "<group>"; };
+		82D80B1C2658F1627EA9F738 /* card_chop.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "card_chop.wav"; sourceTree = "<group>"; };
+		D5DA74366DC77DC352A66F1C /* card_deal.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "card_deal.wav"; sourceTree = "<group>"; };
+		7D7BCA55E9B6DF5CBFF8AAF3 /* card_lose.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "card_lose.wav"; sourceTree = "<group>"; };
+		51C0FA9A838F333481058E0A /* card_pass.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "card_pass.wav"; sourceTree = "<group>"; };
+		8B55AAAF4198EA96217897DF /* card_play.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "card_play.wav"; sourceTree = "<group>"; };
+		A4C0566BC41DB72CD1E0A18F /* card_select.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "card_select.wav"; sourceTree = "<group>"; };
+		57206AA289BC959C0D1F0BE4 /* card_win.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "card_win.wav"; sourceTree = "<group>"; };
+		0A72CE57BA9AD5BAC246C28D /* ui_tap.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "ui_tap.wav"; sourceTree = "<group>"; };
+		50DCA539CCACD820E2103D97 /* voice_chat_chong.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "voice_chat_chong.mp3"; sourceTree = "<group>"; };
+		127C551387B5EE1FFFE92F5F /* voice_chat_doi_heo.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "voice_chat_doi_heo.mp3"; sourceTree = "<group>"; };
+		B78A2198B131B9E2F91AC436 /* voice_chat_heo.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "voice_chat_heo.mp3"; sourceTree = "<group>"; };
+		28EC484FDA1D1BB1DEFC59F1 /* voice_nhat.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "voice_nhat.mp3"; sourceTree = "<group>"; };
+		40A8F3E20EBD7EC1F3AEA770 /* voice_toi_trang.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "voice_toi_trang.mp3"; sourceTree = "<group>"; };
+		DC3866DEB150616A87AA552D /* voice_ung_heo.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "voice_ung_heo.mp3"; sourceTree = "<group>"; };
+		C2DF06457FCCD38E2646067C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		CC9D79F48006C37D6E19A678 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		FA82BE92079C87DAEBBF19C6 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HapticManager.swift"; sourceTree = "<group>"; };
+		669FBF8B7C5C9C43EEEBBB73 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsStore.swift"; sourceTree = "<group>"; };
+		A27CE1B7FE99483148F3DB9D /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoundManager.swift"; sourceTree = "<group>"; };
+		BBC3A95DC03FB3F1F8A590B9 /* TienLenViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TienLenViewModel.swift"; sourceTree = "<group>"; };
+		B95E6369431C420E68D80D0F /* FolkDialogOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FolkDialogOverlay.swift"; sourceTree = "<group>"; };
+		D07757EDB4A6D22BB9CE6202 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GameView.swift"; sourceTree = "<group>"; };
+		0AAB9B5BA48DD489450783D7 /* PlayingCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlayingCardView.swift"; sourceTree = "<group>"; };
+		B9910BC6A6E50C6F8826A5AE /* RoundSettlementOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoundSettlementOverlayView.swift"; sourceTree = "<group>"; };
+		E767B1D976E2E28545972DFC /* MainMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainMenuView.swift"; sourceTree = "<group>"; };
+		5159A8BBADFBA6126E414582 /* RulesGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RulesGuideView.swift"; sourceTree = "<group>"; };
+		92CC38CB090FE01DE7E8D725 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		2EEF5D90437A1D51450F037A /* FolkTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FolkTheme.swift"; sourceTree = "<group>"; };
+		842F79A158E3654A18809F15 /* TienLenEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TienLenEngineTests.swift"; sourceTree = "<group>"; };
+		70DDCDFCEDBB05E664EBAB29 /* TienLen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TienLen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0A3FC113F7A6FEB016DC9CAE /* TienLenTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TienLenTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F001BC2AF9EB5498B3360756 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D6B208DB47DA230159E08E40 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ADCF10F76EBF2A74473E9DC4 = {
+			isa = PBXGroup;
+			children = (
+				554D1A32F14FBA9CA366C42E /* TienLen */,
+				E398BB718824285118C55688 /* TienLenTests */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				70DDCDFCEDBB05E664EBAB29 /* TienLen.app */,
+				0A3FC113F7A6FEB016DC9CAE /* TienLenTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E46C8287872AA7571979DEBB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3C8B1290BA2C9DAE82AF14A1 /* RootView.swift */,
+				B5C5C2C340309B6AE6436F43 /* TienLenApp.swift */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		60A0419C2CEDB728A1D91892 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				2460826C9A0B5528722DFD7E /* TienLenAI.swift */,
+				1BC3FE0EB76758714B50862A /* TienLenRules.swift */,
+			);
+			path = "Engine";
+			sourceTree = "<group>";
+		};
+		2F550B724E576FD623498EB7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2D24D3CAD3D03BABBEF4A913 /* Card.swift */,
+				49952B75353093964664D9B6 /* CardCombo.swift */,
+				AFC67FD207485DDCF9E7829D /* GameModels.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		345C2C4E88FE00CC3BA7695C /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				60A0419C2CEDB728A1D91892 /* Engine */,
+				2F550B724E576FD623498EB7 /* Models */,
+			);
+			path = "Core";
+			sourceTree = "<group>";
+		};
+		0D8DB0A20C8FAC5859EE11EC /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				5874AA5D24CBED0E3BBD7203 /* bgm_flute_1.wav */,
+				9BFC9B6354401409135CA038 /* bgm_flute_2.wav */,
+				D87676C21D4FFF1D7D50B9B4 /* bgm_flute_3.wav */,
+				539087EE480BC51F732716F1 /* bgm_flute_4.wav */,
+				82D80B1C2658F1627EA9F738 /* card_chop.wav */,
+				D5DA74366DC77DC352A66F1C /* card_deal.wav */,
+				7D7BCA55E9B6DF5CBFF8AAF3 /* card_lose.wav */,
+				51C0FA9A838F333481058E0A /* card_pass.wav */,
+				8B55AAAF4198EA96217897DF /* card_play.wav */,
+				A4C0566BC41DB72CD1E0A18F /* card_select.wav */,
+				57206AA289BC959C0D1F0BE4 /* card_win.wav */,
+				0A72CE57BA9AD5BAC246C28D /* ui_tap.wav */,
+				50DCA539CCACD820E2103D97 /* voice_chat_chong.mp3 */,
+				127C551387B5EE1FFFE92F5F /* voice_chat_doi_heo.mp3 */,
+				B78A2198B131B9E2F91AC436 /* voice_chat_heo.mp3 */,
+				28EC484FDA1D1BB1DEFC59F1 /* voice_nhat.mp3 */,
+				40A8F3E20EBD7EC1F3AEA770 /* voice_toi_trang.mp3 */,
+				DC3866DEB150616A87AA552D /* voice_ung_heo.mp3 */,
+			);
+			path = "Sounds";
+			sourceTree = "<group>";
+		};
+		B8F369B924C5E017B5B16C4A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3948926545C414F8B83BE056 /* Assets.xcassets */,
+				0D8DB0A20C8FAC5859EE11EC /* Sounds */,
+				C2DF06457FCCD38E2646067C /* Info.plist */,
+				CC9D79F48006C37D6E19A678 /* PrivacyInfo.xcprivacy */,
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		C2355800A6D404BB36F847E2 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FA82BE92079C87DAEBBF19C6 /* HapticManager.swift */,
+				669FBF8B7C5C9C43EEEBBB73 /* SettingsStore.swift */,
+				A27CE1B7FE99483148F3DB9D /* SoundManager.swift */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		987F78DBBA93856ADC79928C /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				BBC3A95DC03FB3F1F8A590B9 /* TienLenViewModel.swift */,
+			);
+			path = "ViewModels";
+			sourceTree = "<group>";
+		};
+		908C07047FE2A1ABA47359FC /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				B95E6369431C420E68D80D0F /* FolkDialogOverlay.swift */,
+				D07757EDB4A6D22BB9CE6202 /* GameView.swift */,
+				0AAB9B5BA48DD489450783D7 /* PlayingCardView.swift */,
+				B9910BC6A6E50C6F8826A5AE /* RoundSettlementOverlayView.swift */,
+			);
+			path = "Game";
+			sourceTree = "<group>";
+		};
+		B2F1431B53A9648759B54A32 /* Menu */ = {
+			isa = PBXGroup;
+			children = (
+				E767B1D976E2E28545972DFC /* MainMenuView.swift */,
+			);
+			path = "Menu";
+			sourceTree = "<group>";
+		};
+		2357C42DB087F82DB3B56A77 /* Sheets */ = {
+			isa = PBXGroup;
+			children = (
+				5159A8BBADFBA6126E414582 /* RulesGuideView.swift */,
+				92CC38CB090FE01DE7E8D725 /* SettingsView.swift */,
+			);
+			path = "Sheets";
+			sourceTree = "<group>";
+		};
+		C914E9F658ED98A5E562BB66 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				2EEF5D90437A1D51450F037A /* FolkTheme.swift */,
+			);
+			path = "Theme";
+			sourceTree = "<group>";
+		};
+		FAA298F0EDE18DD9B446EDC9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				908C07047FE2A1ABA47359FC /* Game */,
+				B2F1431B53A9648759B54A32 /* Menu */,
+				2357C42DB087F82DB3B56A77 /* Sheets */,
+				C914E9F658ED98A5E562BB66 /* Theme */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		554D1A32F14FBA9CA366C42E /* TienLen */ = {
+			isa = PBXGroup;
+			children = (
+				E46C8287872AA7571979DEBB /* App */,
+				345C2C4E88FE00CC3BA7695C /* Core */,
+				B8F369B924C5E017B5B16C4A /* Resources */,
+				C2355800A6D404BB36F847E2 /* Services */,
+				987F78DBBA93856ADC79928C /* ViewModels */,
+				FAA298F0EDE18DD9B446EDC9 /* Views */,
+			);
+			path = "TienLen";
+			sourceTree = "<group>";
+		};
+		E398BB718824285118C55688 /* TienLenTests */ = {
+			isa = PBXGroup;
+			children = (
+				842F79A158E3654A18809F15 /* TienLenEngineTests.swift */,
+			);
+			path = "TienLenTests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9D9F73E8004FBAE173091026 /* TienLen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "TienLen" */;
+			buildPhases = (
+				8682261519D15BD64A9E5D31 /* Sources */,
+				F001BC2AF9EB5498B3360756 /* Frameworks */,
+				E28FAD8F60ECDED9B4AD087A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TienLen;
+			productName = TienLen;
+			productReference = 70DDCDFCEDBB05E664EBAB29 /* TienLen.app */;
+			productType = "com.apple.product-type.application";
+		};
+		0FB6A2D137D6F867D291EF3C /* TienLenTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 48751F087EE6031B0313610C /* Build configuration list for PBXNativeTarget "TienLenTests" */;
+			buildPhases = (
+				29BEEA3D856852A8CC3247ED /* Sources */,
+				D6B208DB47DA230159E08E40 /* Frameworks */,
+				96B4702EF39C73C4DCF44E6C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F91DD269A960DF09E5BB994B /* PBXTargetDependency */,
+			);
+			name = TienLenTests;
+			productName = TienLenTests;
+			productReference = 0A3FC113F7A6FEB016DC9CAE /* TienLenTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7228033527FEAD2EB845D4B5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					9D9F73E8004FBAE173091026 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					0FB6A2D137D6F867D291EF3C = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 9D9F73E8004FBAE173091026;
+					};
+				};
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "TienLen" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = vi;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				vi,
+				en,
+				Base,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9D9F73E8004FBAE173091026 /* TienLen */,
+				0FB6A2D137D6F867D291EF3C /* TienLenTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E28FAD8F60ECDED9B4AD087A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1CD15838265249BB9F8E42BB /* Assets.xcassets */,
+				9A33ADCDBB4F94953AB0E435 /* bgm_flute_1.wav */,
+				DBB47820A95E6725446AEB56 /* bgm_flute_2.wav */,
+				F03C56CCB852355F739975BD /* bgm_flute_3.wav */,
+				717FAC063BD3A88D6004194C /* bgm_flute_4.wav */,
+				37DA9EEBE55AF25279E7E881 /* card_chop.wav */,
+				0D5BF94C998BE9F7AF35CDB3 /* card_deal.wav */,
+				E31C5C9725DC7D5990C3BFE9 /* card_lose.wav */,
+				927F4ED30CBD7A9CDA6D3E4E /* card_pass.wav */,
+				06B01181FA382578803B0932 /* card_play.wav */,
+				C3BBF59410ECD59DC55135C5 /* card_select.wav */,
+				1C3EF8420607475302E7C808 /* card_win.wav */,
+				847957DD358FD43A7D48BDBB /* ui_tap.wav */,
+				1797A6BFF144D11A6AB9D200 /* voice_chat_chong.mp3 */,
+				37D048470D192526D4C1CBB3 /* voice_chat_doi_heo.mp3 */,
+				34C39166D3E324F2C03172BE /* voice_chat_heo.mp3 */,
+				7079CCB77B8D27EBA260437F /* voice_nhat.mp3 */,
+				D895308531EF6ED2BB50C103 /* voice_toi_trang.mp3 */,
+				58E2C13E5DEC788D8B20E24E /* voice_ung_heo.mp3 */,
+				456CACD6736465A512854B7F /* PrivacyInfo.xcprivacy */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96B4702EF39C73C4DCF44E6C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8682261519D15BD64A9E5D31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D430D5C0B51F49C59B5FE05B /* RootView.swift */,
+				2152685F2DEC08E627A0603B /* TienLenApp.swift */,
+				1D5DD8DB696837B0C48604CF /* TienLenAI.swift */,
+				3D89B0F9260C9553D4853D16 /* TienLenRules.swift */,
+				CA303B49A2C5D2EAE79D6FE4 /* Card.swift */,
+				1707F8C777341E6B505A2556 /* CardCombo.swift */,
+				E3A1082BEC8F7AE9C7E3254E /* GameModels.swift */,
+				1F6B9E06DFE2E260CC9254E0 /* HapticManager.swift */,
+				2C6BE896D7259EA6A2FBF65B /* SettingsStore.swift */,
+				7414DF5D9CC9F7C38A7454C9 /* SoundManager.swift */,
+				2BAE89D4C1ED6351DABD7458 /* TienLenViewModel.swift */,
+				3A05EC0E44B30C47C919D970 /* FolkDialogOverlay.swift */,
+				34AD5B5C97E0423FAF747681 /* GameView.swift */,
+				A0D5A7010B5C103EA240E13A /* PlayingCardView.swift */,
+				7700692AD2E94615B56DAFE5 /* RoundSettlementOverlayView.swift */,
+				80436BB3696AE8F5B370E20B /* MainMenuView.swift */,
+				347E38F37C9D2C003CC3FEA9 /* RulesGuideView.swift */,
+				A9F10C1CADA6F45566C44889 /* SettingsView.swift */,
+				DF173261020D7D11DDBC0E24 /* FolkTheme.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		29BEEA3D856852A8CC3247ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E059654CCDA28034016D8A46 /* TienLenEngineTests.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F91DD269A960DF09E5BB994B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9D9F73E8004FBAE173091026 /* TienLen */;
+			targetProxy = A9CE225BB14B07B8F7836E10 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		855D4B0C75ECD556474FD8F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4E74312DBBD620AE1CB5D771 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		967DE5DAE8F9C3546488D3FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TienLen/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tienlen.game;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		70A5F3AAC43D0790B57ED51A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TienLen/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tienlen.game;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		616BE68C55EDB13288068B2F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tienlen.game.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TienLen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TienLen";
+			};
+			name = Debug;
+		};
+		E78E6D81968C56020FDC7FF2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tienlen.game.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TienLen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TienLen";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "TienLen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				855D4B0C75ECD556474FD8F5 /* Debug */,
+				4E74312DBBD620AE1CB5D771 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "TienLen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				967DE5DAE8F9C3546488D3FD /* Debug */,
+				70A5F3AAC43D0790B57ED51A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		48751F087EE6031B0313610C /* Build configuration list for PBXNativeTarget "TienLenTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				616BE68C55EDB13288068B2F /* Debug */,
+				E78E6D81968C56020FDC7FF2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7228033527FEAD2EB845D4B5 /* Project object */;
+}
